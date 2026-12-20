@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "ENUT [PAIS] en Python"
+type: software
+authors:
+  - name: "ProgramBI"
+    website: "https://www.programbi.com"
+license: MIT
+repository-code: "https://github.com/programbi/[REPO_SLUG]"

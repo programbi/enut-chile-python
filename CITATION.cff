@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si utilizas este análisis en Python de la II ENUT 2023, cita a ProgramBI y al INE Chile."
+title: "ENUT Chile en Python: uso del tiempo y trabajo no remunerado (II ENUT 2023)"
+type: software
+authors:
+  - name: "ProgramBI"
+    website: "https://www.programbi.com"
+license: MIT
+repository-code: "https://github.com/programbi/enut-chile-python"
+url: "https://www.programbi.com/datos/codigo"
+date-released: "2026-12-20"
+keywords:
+  - enut
+  - uso-del-tiempo
+  - ine-chile
+  - chile
+  - python
+  - duckdb
+  - power-bi
+references:
+  - type: software
+    title: "Encuesta Nacional sobre Uso del Tiempo (ENUT)"
+    authors:
+      - name: "Instituto Nacional de Estadísticas Chile"
+    repository-code: "https://github.com/INE-CHILE-OFICIAL/ENUT"
+    license: MIT

@@ -1,0 +1,19 @@
+[project]
+name = "enut-chile-python"
+version = "1.0.0"
+description = "Análisis reproducible en Python de la II ENUT 2023 del INE Chile."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+exclude = ["plantilla", ".venv", "input", "output"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

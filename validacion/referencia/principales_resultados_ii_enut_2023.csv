@@ -1,0 +1,5 @@
+cuadro,periodo_dia,categoria,sexo,indicador,valor_ref_horas,hhmm_ref,fuente,fecha_publicacion
+tnr_region,dt,Total país,Mujer,tiempo_promedio,4.9500,04:57,INE Chile Principales Resultados II ENUT 2023,2025-01
+tnr_region,dt,Total país,Hombre,tiempo_promedio,2.8667,02:52,INE Chile Principales Resultados II ENUT 2023,2025-01
+cgt_sexo,dt,Carga global de trabajo,Mujer,tiempo_promedio,10.9667,10:58,INE Chile Principales Resultados II ENUT 2023,2025-01
+cgt_sexo,dt,Carga global de trabajo,Hombre,tiempo_promedio,9.8167,09:49,INE Chile Principales Resultados II ENUT 2023,2025-01

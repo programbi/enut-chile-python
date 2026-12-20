@@ -1,0 +1,40 @@
+﻿cuadro,periodo_dia,dimension,categoria,sexo,indicador,estimacion,hhmm,unidad,ic_inf,ic_sup,n_muestral,n_expandido
+ts_sexo,ds,actividad,Cuidados personales,Hombre,tiempo_promedio,9.3276,09:20,horas,9.272,9.3832,11857,7347532.0
+ts_sexo,ds,actividad,Cuidados personales,Mujer,tiempo_promedio,9.7453,09:45,horas,9.6867,9.8039,16620,7778778.0
+ts_sexo,ds,actividad,Cuidados personales,Total,tiempo_promedio,9.5424,09:33,horas,9.4979,9.587,28477,15126310.0
+ts_sexo,ds,actividad,Trabajo en la ocupación y educación,Hombre,tiempo_promedio,6.0127,06:01,horas,5.8717,6.1536,11857,7347532.0
+ts_sexo,ds,actividad,Trabajo en la ocupación y educación,Mujer,tiempo_promedio,4.0472,04:03,horas,3.9252,4.1691,16620,7778778.0
+ts_sexo,ds,actividad,Trabajo en la ocupación y educación,Total,tiempo_promedio,5.0019,05:00,horas,4.8971,5.1067,28477,15126310.0
+ts_sexo,ds,actividad,Trabajo no remunerado,Hombre,tiempo_promedio,2.6909,02:41,horas,2.6072,2.7746,11857,7347532.0
+ts_sexo,ds,actividad,Trabajo no remunerado,Mujer,tiempo_promedio,4.9858,04:59,horas,4.8775,5.0942,16620,7778778.0
+ts_sexo,ds,actividad,Trabajo no remunerado,Total,tiempo_promedio,3.8711,03:52,horas,3.7939,3.9483,28477,15126310.0
+ts_sexo,ds,actividad,"Ocio, vida social y uso de MCM",Hombre,tiempo_promedio,6.1966,06:12,horas,6.0799,6.3134,11707,7266258.5
+ts_sexo,ds,actividad,"Ocio, vida social y uso de MCM",Mujer,tiempo_promedio,5.8288,05:50,horas,5.7214,5.9363,16375,7677630.6
+ts_sexo,ds,actividad,"Ocio, vida social y uso de MCM",Total,tiempo_promedio,6.0077,06:00,horas,5.9186,6.0967,28082,14943889.1
+cgt_sexo,ds,componente_cgt,Carga global de trabajo,Hombre,tiempo_promedio,11.7749,11:46,horas,11.6321,11.9178,5318,3595844.5
+cgt_sexo,ds,componente_cgt,Carga global de trabajo,Mujer,tiempo_promedio,12.9529,12:57,horas,12.7811,13.1247,5706,2767446.5
+cgt_sexo,ds,componente_cgt,Carga global de trabajo,Total,tiempo_promedio,12.2872,12:17,horas,12.1669,12.4075,11024,6363291.0
+cgt_sexo,ds,componente_cgt,Trabajo en la ocupación,Hombre,tiempo_promedio,8.9798,08:59,horas,8.8631,9.0964,5318,3595844.5
+cgt_sexo,ds,componente_cgt,Trabajo en la ocupación,Mujer,tiempo_promedio,8.3115,08:19,horas,8.192,8.431,5706,2767446.5
+cgt_sexo,ds,componente_cgt,Trabajo en la ocupación,Total,tiempo_promedio,8.6891,08:41,horas,8.6011,8.7772,11024,6363291.0
+cgt_sexo,ds,componente_cgt,Trabajo no remunerado,Hombre,tiempo_promedio,2.7952,02:48,horas,2.6796,2.9107,5318,3595844.5
+cgt_sexo,ds,componente_cgt,Trabajo no remunerado,Mujer,tiempo_promedio,4.6414,04:38,horas,4.4793,4.8034,5706,2767446.5
+cgt_sexo,ds,componente_cgt,Trabajo no remunerado,Total,tiempo_promedio,3.5981,03:36,horas,3.4902,3.706,11024,6363291.0
+cgt_sexo,fds,componente_cgt,Carga global de trabajo,Hombre,tiempo_promedio,10.4883,10:29,horas,10.2289,10.7477,1949,1297860.6
+cgt_sexo,fds,componente_cgt,Carga global de trabajo,Mujer,tiempo_promedio,11.5967,11:36,horas,11.2941,11.8993,1937,949735.4
+cgt_sexo,fds,componente_cgt,Carga global de trabajo,Total,tiempo_promedio,10.9567,10:57,horas,10.7491,11.1642,3886,2247596.0
+cgt_sexo,fds,componente_cgt,Trabajo en la ocupación,Hombre,tiempo_promedio,7.5136,07:31,horas,7.2509,7.7764,1949,1297860.6
+cgt_sexo,fds,componente_cgt,Trabajo en la ocupación,Mujer,tiempo_promedio,7.0861,07:05,horas,6.8148,7.3573,1937,949735.4
+cgt_sexo,fds,componente_cgt,Trabajo en la ocupación,Total,tiempo_promedio,7.333,07:20,horas,7.1305,7.5355,3886,2247596.0
+cgt_sexo,fds,componente_cgt,Trabajo no remunerado,Hombre,tiempo_promedio,2.9747,02:58,horas,2.7673,3.1821,1949,1297860.6
+cgt_sexo,fds,componente_cgt,Trabajo no remunerado,Mujer,tiempo_promedio,4.5106,04:31,horas,4.2148,4.8063,1937,949735.4
+cgt_sexo,fds,componente_cgt,Trabajo no remunerado,Total,tiempo_promedio,3.6237,03:37,horas,3.4432,3.8041,3886,2247596.0
+cgt_sexo,dt,componente_cgt,Carga global de trabajo,Hombre,tiempo_promedio,9.8181,09:49,horas,9.6857,9.9506,6027,4023897.8
+cgt_sexo,dt,componente_cgt,Carga global de trabajo,Mujer,tiempo_promedio,10.9642,10:58,horas,10.8051,11.1234,6307,3075766.6
+cgt_sexo,dt,componente_cgt,Carga global de trabajo,Total,tiempo_promedio,10.3147,10:19,horas,10.2025,10.4269,12334,7099664.4
+cgt_sexo,dt,componente_cgt,Trabajo en la ocupación,Hombre,tiempo_promedio,6.9282,06:56,horas,6.8257,7.0306,6027,4023897.8
+cgt_sexo,dt,componente_cgt,Trabajo en la ocupación,Mujer,tiempo_promedio,6.1415,06:08,horas,6.0409,6.2421,6307,3075766.6
+cgt_sexo,dt,componente_cgt,Trabajo en la ocupación,Total,tiempo_promedio,6.5874,06:35,horas,6.5109,6.6639,12334,7099664.4
+cgt_sexo,dt,componente_cgt,Trabajo no remunerado,Hombre,tiempo_promedio,2.89,02:53,horas,2.7891,2.9908,6027,4023897.8
+cgt_sexo,dt,componente_cgt,Trabajo no remunerado,Mujer,tiempo_promedio,4.8227,04:49,horas,4.6789,4.9665,6307,3075766.6
+cgt_sexo,dt,componente_cgt,Trabajo no remunerado,Total,tiempo_promedio,3.7273,03:44,horas,3.6317,3.8228,12334,7099664.4
